@@ -1,0 +1,25 @@
+<ion-content class="margin-top">
+
+  <div class="d-flex-center">
+    <form [formGroup]="form" class="auth-form" (ngSubmit)="submit()" (keypress.enter)="submit()">
+
+      <h1>
+        Millones de canciones en un<br>solo lugar
+      </h1>
+      
+      <ion-button expand="block" routerLink="log-in" routerLinkActive="router-link-active" class="submit text"
+        type="submit" shape="round">
+        <strong>Inicia sesión</strong> 
+        <ion-icon slot="end" name="log-in-outline"></ion-icon>
+      </ion-button>
+
+      <ion-button class="ion-margin-top text color" routerLink="sign-up" routerLinkActive="router-link-active" expand="block" shape="round">
+        <strong>Registro</strong> 
+        <ion-icon slot="end" name="person-add-outline"></ion-icon>
+      </ion-button>
+
+    </form>
+  </div>
+
+
+</ion-content>
